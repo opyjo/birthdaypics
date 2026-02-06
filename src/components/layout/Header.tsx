@@ -66,13 +66,13 @@ export function Header({ images }: HeaderProps) {
           className="text-5xl md:text-7xl font-bold text-center mb-4 font-title drop-shadow-lg"
           variants={itemVariants}
         >
-          Happy Birthday Mummy Ibk! 🎉
+          Mrs Loretta Iyabode Folorunsho&apos;s 60th Birthday! 🎉
         </motion.h1>
         <motion.p
           className="text-xl md:text-2xl text-center opacity-90 font-body drop-shadow-lg"
           variants={itemVariants}
         >
-          A celebration in photos
+          A celebration of 60 wonderful years
         </motion.p>
       </motion.div>
 

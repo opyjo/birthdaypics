@@ -7,10 +7,10 @@ export function Footer() {
         <div className="flex items-center justify-center gap-2 text-gray-600">
           <span>Made with</span>
           <Heart className="w-5 h-5 text-pink-500 fill-pink-500" />
-          <span>for Mummy Ibk</span>
+          <span>for Mrs Loretta Iyabode Folorunsho</span>
         </div>
         <p className="text-sm text-gray-500 mt-2">
-          {new Date().getFullYear()} • A birthday celebration
+          {new Date().getFullYear()} • A 60th birthday celebration
         </p>
       </div>
     </footer>

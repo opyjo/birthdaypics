@@ -15,8 +15,8 @@ const dancingScript = Dancing_Script({
 });
 
 export const metadata: Metadata = {
-  title: "Happy Birthday Mummy Ibk!",
-  description: "A celebration in photos - Happy Birthday Mummy Ibk!",
+  title: "Mrs Loretta Iyabode Folorunsho's 60th Birthday Party!",
+  description: "A celebration in photos - Mrs Loretta Iyabode Folorunsho's 60th Birthday Party!",
 };
 
 export default function RootLayout({
